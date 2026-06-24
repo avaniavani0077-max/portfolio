@@ -1,0 +1,26 @@
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.skills {
+  width: 90%;
+  margin: auto;
+}
+
+.card {
+  background-color: white;
+  margin: 20px 0;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
